@@ -5,3 +5,14 @@
 (http://www.team358.org/files/programming/ControlSystem2015-2019/images/XBoxControlMapping.jpg)
 
 ## PID
+Connecting PID concepts to programming
+https://www.societyofrobots.com/programming_PID.shtml
+
+PID w/ Potentiometer example
+https://github.com/brad95411/PotentiometerPIDExample/blob/master/src/com/zephyr/robots/Robot.java
+
+Plain ol' PID
+https://code.google.com/p/frcteam443/source/browse/trunk/2010_Post_Season/Geisebot/src/freelancelibj/PIDController.java?r=17
+
+
+
