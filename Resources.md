@@ -16,3 +16,6 @@ https://code.google.com/p/frcteam443/source/browse/trunk/2010_Post_Season/Geiseb
 
 ## navX MXP 
 http://www.pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/
+
+## Drivetrain
+https://wpilib.screenstepslive.com/s/3120/m/7882/l/85166-driving-the-robot-with-tank-drive-and-joysticks
