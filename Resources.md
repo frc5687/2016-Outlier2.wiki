@@ -19,3 +19,6 @@ http://www.pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/
 
 ## Drivetrain
 https://wpilib.screenstepslive.com/s/3120/m/7882/l/85166-driving-the-robot-with-tank-drive-and-joysticks
+
+inverting motors:
+http://wpilib.screenstepslive.com/s/3120/m/7912/l/85778-composite-controllers-robotdrive
